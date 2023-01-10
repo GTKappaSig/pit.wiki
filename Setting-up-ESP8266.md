@@ -1,7 +1,5 @@
-1) take out of package
-1) plug ESP8266 to computer (via microusb)
-1) Setup ESP8266 Board on Arduino IDE with [this repo](https://github.com/esp8266/Arduino#installing-with-boards-manager)'s instructions
-1) Register the board on GTOther
+# Connecting to WiFi
+First, you need to install drivers so setup ESP8266 Board on Arduino IDE with [this repo](https://github.com/esp8266/Arduino#installing-with-boards-manager)'s instructions
 ### Getting Mac IP
 ```
 #include <ESP8266WiFi.h>
@@ -49,4 +47,5 @@ void setup() {
 
 void loop() { }
 ```
-5) [Compile](https://kno.wled.ge/advanced/compiling-wled/) & upload WLED with the [autosave usermod](https://github.com/Aircoookie/WLED/issues/1926) 
+# Install WLED
+[Compile](https://kno.wled.ge/advanced/compiling-wled/) & upload WLED with the [autosave usermod](https://github.com/Aircoookie/WLED/issues/1926) 

@@ -1,3 +1,5 @@
+# About
+The pit will have "[ESP8266 NodeMCU LUA CH340 ESP-12E WiFi Internet Development Board](https://www.amazon.com/ESP8266-Internet-Development-Wireless-Micropython/dp/B07RNX3W9J/ref=sr_1_5?)"s to control all of the RGB Strips. Currently we have a generic white box, an arduino, and a music sensitive box controlling our current strips. The ESP8266 Controller is programmable and can be controlled over wifi which blows all of our current options out of the water.
 # Connecting to WiFi
 First, you need to install drivers so setup ESP8266 Board on Arduino IDE with [this repo](https://github.com/esp8266/Arduino#installing-with-boards-manager)'s instructions
 ### Getting Mac IP
@@ -48,4 +50,6 @@ void setup() {
 void loop() { }
 ```
 # Install WLED
+[WLED Install Website](https://install.wled.me)
+
 [Compile](https://kno.wled.ge/advanced/compiling-wled/) & upload WLED with the [autosave usermod](https://github.com/Aircoookie/WLED/issues/1926) 

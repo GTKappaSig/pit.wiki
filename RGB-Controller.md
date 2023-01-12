@@ -2,6 +2,8 @@
 The pit will have "[ESP8266 NodeMCU LUA CH340 ESP-12E WiFi Internet Development Board](https://www.amazon.com/ESP8266-Internet-Development-Wireless-Micropython/dp/B07RNX3W9J/ref=sr_1_5?)"s to control all of the RGB Strips. Currently we have a generic white box, an arduino, and a music sensitive box controlling our current strips. The ESP8266 Controller is programmable and can be controlled over wifi which blows all of our current options out of the water.
 # Connecting to WiFi
 First, you need to install drivers so setup ESP8266 Board on Arduino IDE with [this repo](https://github.com/esp8266/Arduino#installing-with-boards-manager)'s instructions
+- [GT LAWN Device Manager](https://portal.lawn.gatech.edu/devices)
+- [Long term device registration form](https://gatech.service-now.com/home/?id=sc_cat_item&sys_id=d24c4f58db0ad854fc9efe8d0f9619b6)
 ### Getting Mac IP
 ```
 #include <ESP8266WiFi.h>

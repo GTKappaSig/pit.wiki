@@ -1,0 +1,1 @@
+https://fcc.report/FCC-ID/2AOCT-3RSP019BZ/5324825.pdf

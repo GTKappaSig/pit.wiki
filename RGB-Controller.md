@@ -57,4 +57,4 @@ void loop() { }
 [Compile](https://kno.wled.ge/advanced/compiling-wled/) & upload WLED with the [autosave usermod](https://github.com/Aircoookie/WLED/issues/1926) 
 # Links
 - [WS2811 Documentation](https://cdn-shop.adafruit.com/datasheets/WS2811.pdf)
--[LedFX](https://ledfx.readthedocs.io)
+- [LedFX](https://ledfx.readthedocs.io)

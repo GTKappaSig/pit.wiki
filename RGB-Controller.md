@@ -5,6 +5,7 @@ First, you need to install drivers so setup ESP8266 Board on Arduino IDE with [t
 - [GT LAWN Device Manager](https://portal.lawn.gatech.edu/devices)
 - [Long term device registration form](https://gatech.service-now.com/home/?id=sc_cat_item&sys_id=d24c4f58db0ad854fc9efe8d0f9619b6)
 ### Getting Mac IP
+run this script in the arduino IDE when connected to the controller:
 ```
 #include <ESP8266WiFi.h>
  
@@ -21,6 +22,8 @@ void setup(){
  
 void loop(){}
 ```
+Go to serial monitor and it should give you an output like this:
+<img width="954" alt="Screenshot 2023-07-07 at 5 17 41 PM" src="https://github.com/GTKappaSig/pit/assets/17306743/88eb2f99-6250-4873-ae69-c2e638c37330">
 ### Connecting to WIFI
 ```
 #include <ESP8266WiFi.h>        // Include the Wi-Fi library

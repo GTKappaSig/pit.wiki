@@ -52,6 +52,11 @@ void loop() { }
 [WLED Install Website](https://install.wled.me)
 
 [Compile](https://kno.wled.ge/advanced/compiling-wled/) & upload WLED with the [autosave usermod](https://github.com/Aircoookie/WLED/issues/1926) 
+
+mainly add this line: `-D USERMOD_AUTO_SAVE`
+
+modify `default_envs` to just `default_envs = nodemcuv2, esp8266_2m`
+
 # Links
 - [WS2811 Documentation](https://cdn-shop.adafruit.com/datasheets/WS2811.pdf)
 - [LedFX](https://ledfx.readthedocs.io)

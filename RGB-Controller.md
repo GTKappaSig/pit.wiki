@@ -9,15 +9,9 @@ run this script in the arduino IDE when connected to the controller:
 ```
 #include <ESP8266WiFi.h>
  
-void setup(){
- 
+void setup () {
    Serial.begin(115200);
-   delay(500);
- 
-   Serial.println();
-   Serial.print("MAC: ");
-   Serial.println(WiFi.macAddress());
- 
+   Serial.println("MAC: " + WiFi.macAddress());
 }
  
 void loop(){}

@@ -57,9 +57,15 @@ mainly add this line: `-D USERMOD_AUTO_SAVE`
 
 modify `default_envs` to just `default_envs = nodemcuv2, esp8266_2m`
 # Setup
-setup correct leds and skips init. Color order: `RGB`
+setup correct leds and skips init. Color order: `RGB`. GPIO: `5`
 ## DJ Background
 - 583 leds
+- native ip: `169.254.1.116`
+- static ip: `169.254.1.69`
+## KSig Sign
+- ? leds
+- native ip: `169.254.1.125`
+- static ip: `169.254.1.70`
 # Links
 - [WS2811 Documentation](https://cdn-shop.adafruit.com/datasheets/WS2811.pdf)
 - [LedFX](https://ledfx.readthedocs.io)

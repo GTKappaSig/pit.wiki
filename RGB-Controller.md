@@ -11,7 +11,7 @@ run this script in the arduino IDE when connected to the controller:
  
 void setup () {
    Serial.begin(115200);
-   Serial.println("MAC: " + WiFi.macAddress());
+   Serial.println("\nMAC: " + WiFi.macAddress());
 }
  
 void loop(){}

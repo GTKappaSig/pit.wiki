@@ -63,7 +63,7 @@ setup correct leds and skips init. Color order: `RGB`. GPIO: `5`
 - native ip: `169.254.1.116`
 - static ip: `169.254.1.69`
 ## KSig Sign
-- ? leds
+- 379 leds (skip first 2)
 - native ip: `169.254.1.125`
 - static ip: `169.254.1.70`
 ## Seats

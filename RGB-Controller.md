@@ -66,6 +66,18 @@ setup correct leds and skips init. Color order: `RGB`. GPIO: `5`
 - ? leds
 - native ip: `169.254.1.125`
 - static ip: `169.254.1.70`
+## Seats
+- 420 leds
+- native ip: `169.254.1.103`
+- static ip: `169.254.1.71`
+## Bar
+- ? leds
+- native ip: `169.254.1.129`
+- static ip: `169.254.1.71`
+## Pool
+- 1-ish leds
+- native ip: `169.254.1.108`
+- static ip: `169.254.1.73`
 # Links
 - [WS2811 Documentation](https://cdn-shop.adafruit.com/datasheets/WS2811.pdf)
 - [LedFX](https://ledfx.readthedocs.io)

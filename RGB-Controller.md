@@ -73,7 +73,7 @@ setup correct leds and skips init. Color order: `RGB`. GPIO: `5`
 ## Bar
 - ? leds
 - native ip: `169.254.1.129`
-- static ip: `169.254.1.71`
+- static ip: `169.254.1.72`
 ## Pool
 - 1-ish leds
 - native ip: `169.254.1.108`

@@ -1,5 +1,10 @@
 # About
 The pit will have "[ESP8266 NodeMCU LUA CH340 ESP-12E WiFi Internet Development Board](https://www.amazon.com/ESP8266-Internet-Development-Wireless-Micropython/dp/B07RNX3W9J/ref=sr_1_5?)"s to control all of the RGB Strips. Currently we have a generic white box, an arduino, and a music sensitive box controlling our current strips. The ESP8266 Controller is programmable and can be controlled over wifi which blows all of our current options out of the water.
+# Setting Up Environment
+[External Documentation](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
+1) In your Arduino IDE, go to File > Preferences
+1) Enter ```http://arduino.esp8266.com/stable/package_esp8266com_index.json``` into the “Additional Boards Manager URLs” field as shown in the figure below. Then, click the “OK” button:
+
 # Connecting to WiFi
 First, you need to install drivers so setup ESP8266 Board on Arduino IDE with [this repo](https://github.com/esp8266/Arduino#installing-with-boards-manager)'s instructions
 - [GT LAWN Device Manager](https://portal.lawn.gatech.edu/devices)
@@ -62,6 +67,7 @@ setup correct leds and skips init. Color order: `RGB`. GPIO: `5`
 - 583 leds
 - native ip: `169.254.1.116`
 - static ip: `169.254.1.69`
+- MAC: `BC:FF:4D:5F:93:96`
 ## KSig Sign
 - 379 leds (skip first 2)
 - native ip: `169.254.1.125`
